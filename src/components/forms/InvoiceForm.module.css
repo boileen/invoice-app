@@ -1,0 +1,193 @@
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 103px;
+  width: calc(100% - 103px);
+  height: 100vh;
+  background: rgba(0, 0, 0, 0.5);
+  z-index: 99;
+}
+
+.drawer {
+  width: 616px;
+  height: 100%;
+  background: #fff;
+  border-radius: 0 20px 20px 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.contentWrapper {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.title {
+  padding: 56px 56px 48px;
+  font-size: 24px;
+  color: #0c0e16;
+  font-weight: 700;
+}
+
+.scrollArea {
+  flex: 1;
+  overflow-y: auto;
+  padding: 0 56px 40px 56px;
+}
+
+.sectionLabel {
+  color: #7c5dfa;
+  font-weight: 700;
+  font-size: 12px;
+  margin-bottom: 24px;
+  display: block;
+}
+
+.field {
+  margin-bottom: 24px;
+  display: flex;
+  flex-direction: column;
+}
+
+.field label {
+  color: #7e88c3;
+  font-size: 12px;
+  margin-bottom: 10px;
+}
+
+.field input {
+  width: 100%;
+  box-sizing: border-box;
+  height: 48px;
+  border: 1px solid #dfe3fa;
+  border-radius: 4px;
+  padding: 0 20px;
+  font-weight: 700;
+  color: #0c0e16;
+  outline: none;
+}
+
+.field select {
+  width: 100%;
+  box-sizing: border-box;
+  height: 48px;
+  border: 1px solid #dfe3fa;
+  border-radius: 4px;
+  padding: 0 20px;
+  font-weight: 700;
+  color: #0c0e16;
+  outline: none;
+  background-color: #fff;
+  cursor: pointer;
+}
+
+.grid3 {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  column-gap: 24px;
+  width: 100%;
+}
+
+.grid2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  column-gap: 24px;
+  width: 100%;
+}
+
+/* Item List Grid */
+.itemGridHeader {
+  display: grid;
+  grid-template-columns: 3fr 1fr 1.5fr 1fr 0.5fr;
+  gap: 16px;
+  color: #7e88c3;
+  font-size: 12px;
+  margin-bottom: 16px;
+}
+
+.itemRow {
+  display: grid;
+  grid-template-columns: 3fr 1fr 1.5fr 1fr 0.5fr;
+  gap: 16px;
+  align-items: center;
+  margin-bottom: 18px;
+}
+
+.itemRow .field { margin: 0; }
+
+.totalVal {
+  color: #888eb0;
+  font-weight: 700;
+  font-size: 12px;
+}
+
+/* Delete Button and Icon Fix */
+.deleteBtn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+}
+
+.deleteImg {
+  width: 13px;  /* Match design scale */
+  height: 16px;
+  object-fit: contain;
+  transition: filter 0.3s ease;
+}
+
+.deleteBtn:hover .deleteImg {
+  filter: brightness(0) saturate(100%) invert(53%) sepia(86%) saturate(3501%) hue-rotate(323deg) brightness(97%) contrast(93%);
+}
+
+.addNewBtn {
+  width: 100%;
+  background: #f9fafe;
+  color: #7e88c3;
+  padding: 16px;
+  border-radius: 24px;
+  font-weight: 700;
+  border: none;
+  margin-top: 16px;
+}
+
+.footer {
+  padding: 32px 56px;
+  background: #fff;
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+  box-shadow: 0 -10px 20px rgba(0,0,0,0.05);
+}
+
+.discardBtn, .cancelBtn {
+  margin-right: auto;
+  background: #f9fafe;
+  color: #7e88c3;
+  padding: 16px 24px;
+  border-radius: 24px;
+  font-weight: 700;
+  border: none;
+}
+
+.draftBtn { background: #373b53; color: #888eb0; padding: 16px 24px; border-radius: 24px; border: none; font-weight: 700; }
+.sendBtn, .saveChangesBtn { background: #7c5dfa; color: #fff; padding: 16px 24px; border-radius: 24px; border: none; font-weight: 700; cursor: pointer; }
+
+/* Error Styling */
+.errorInput {
+  border: 2px solid #EC5757 !important;
+}
+
+.errorText {
+  color: #EC5757;
+  font-size: 10px;
+  margin-top: -20px;
+  margin-bottom: 12px;
+  display: block;
+  font-weight: 700;
+}

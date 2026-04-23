@@ -1,0 +1,158 @@
+.container {
+  max-width: 730px;
+  margin: 72px auto;
+  width: 100%;
+  padding: 0 24px;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 65px;
+}
+
+.title {
+  font-size: 32px;
+  color: #0C0E16;
+  font-weight: 700;
+  letter-spacing: -1px;
+}
+
+.subtext {
+  color: #888EB0;
+  font-size: 12px;
+}
+
+.headerRight {
+  display: flex;
+  align-items: center;
+}
+
+.filterWrapper {
+  position: relative;
+  margin-right: 40px;
+  cursor: pointer;
+}
+
+.filterTrigger {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.filterText {
+  font-weight: 700;
+  color: #0C0E16;
+  font-size: 12px;
+}
+
+.arrowDownPng {
+  width: 10px;
+  height: 7px;
+  object-fit: contain;
+  transition: transform 0.2s ease;
+}
+
+.arrowRotate { transform: rotate(180deg); }
+
+.dropdown {
+  position: absolute;
+  top: 45px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 192px;
+  background: #FFFFFF;
+  box-shadow: 0 10px 20px rgba(72, 84, 159, 0.25);
+  border-radius: 8px;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  z-index: 100;
+}
+
+.checkboxLabel {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  font-weight: 700;
+  font-size: 12px;
+  color: #0C0E16;
+  cursor: pointer;
+}
+
+.checkboxLabel input { display: none; }
+
+.customCheck {
+  width: 16px;
+  height: 16px;
+  background: #DFE3FA;
+  border-radius: 2px;
+  position: relative;
+}
+
+.checkboxLabel input:checked + .customCheck { background: #7C5DFA; }
+
+.checkboxLabel input:checked + .customCheck::after {
+  content: "";
+  position: absolute;
+  left: 5px; top: 2px;
+  width: 4px; height: 8px;
+  border: solid white;
+  border-width: 0 2px 2px 0;
+  transform: rotate(45deg);
+}
+
+.newInvoiceBtn {
+  background: #7C5DFA;
+  color: white;
+  padding: 8px 15px 8px 8px;
+  border-radius: 24px;
+  border: none;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  cursor: pointer;
+}
+
+.plusCircle {
+  background: white;
+  width: 32px; height: 32px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.plusPng { width: 10px; height: 10px; }
+
+.invoiceCard {
+  background: #fff;
+  margin-bottom: 16px;
+  padding: 28px 32px;
+  border-radius: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 10px 10px -10px rgba(72, 84, 159, 0.1);
+  cursor: pointer;
+  border: 1px solid transparent;
+}
+
+.invoiceCard:hover { border-color: #7C5DFA; }
+
+.cardLeft, .cardRight { display: flex; align-items: center; gap: 20px; }
+
+.id { font-weight: 700; color: #0C0E16; width: 70px; }
+.id span { color: #888EB0; }
+.date, .name { color: #888EB0; font-size: 12px; width: 100px; }
+.total { font-size: 16px; font-weight: 700; color: #0C0E16; text-align: right; width: 100px; }
+
+.badgeContainer { width: 104px; flex-shrink: 0; }
+
+.arrowRightPng { width: 7px; height: 10px; object-fit: contain; }
+
+.hideMobile { display: inline; }
+@media (max-width: 600px) { .hideMobile { display: none; } }

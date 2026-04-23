@@ -131,6 +131,58 @@ Works on all modern browsers that support:
 - Invoice IDs are auto-generated but can be customized during creation
 - Refresh the page anytime - your data will be there
 
+## Troubleshooting
+
+### App not working on another browser
+**Issue:** The app works on Chrome/Firefox but not on other browsers.
+**Solutions:**
+- Clear browser cache and cookies
+- Disable browser extensions that might interfere (ad blockers, privacy tools)
+- Check browser console for errors (F12 → Console tab)
+- Ensure your browser has JavaScript enabled
+- Try a different browser to isolate the issue
+
+### Private browsing mode errors
+**Issue:** "Unable to access localStorage" message appears.
+**Solution:** The app works but data won't persist in private/incognito mode. Switch to normal browsing mode for data persistence.
+
+### Deployment shows blank page or errors
+**Possible causes and fixes:**
+1. **Wrong deployment path** - If deploying to a subdirectory (e.g., `example.com/invoice-app`), update the `base` value in `vite.config.js`:
+   ```javascript
+   export default defineConfig({
+     base: '/invoice-app/',
+     // ...
+   })
+   ```
+   Then rebuild: `npm run build`
+
+2. **Asset paths broken** - Ensure the build files in the `dist` folder are deployed correctly.
+
+3. **Missing environment** - Make sure Node.js and npm are available on the server for building.
+
+4. **CORS issues** - If accessing from a different domain, check server CORS headers.
+
+### Data not persisting
+**Issue:** Invoices disappear after refresh.
+**Causes and fixes:**
+- localStorage is disabled or full (clear browser storage)
+- Private/incognito browsing mode (use normal mode)
+- Check browser console for storage errors
+
+## Development
+
+### Debugging Tips
+- Open browser DevTools (F12) to see console logs and errors
+- Check the Application tab to view localStorage data
+- Use React DevTools browser extension for component debugging
+- Set `sourcemap: true` in `vite.config.js` for easier debugging
+
+### Performance
+- Production builds are automatically minified
+- Images are optimized during build
+- Large invoices load instantly with local storage
+
 ## Contributing
 
 Feel free to fork this project and submit pull requests for any improvements.

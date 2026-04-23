@@ -1,0 +1,160 @@
+.container {
+  width: 100%;
+  max-width: 730px;
+  margin: 0 auto;
+  padding-bottom: 56px;
+}
+
+.backBtn {
+  background: none;
+  border: none;
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  font-weight: 700;
+  color: #0C0E16;
+  cursor: pointer;
+  margin-bottom: 32px;
+  margin-top: 32px;
+  font-family: 'League Spartan', sans-serif;
+}
+
+.arrowLeft {
+  border: solid #7C5DFA;
+  border-width: 0 2px 2px 0;
+  display: inline-block;
+  padding: 3px;
+  transform: rotate(135deg);
+}
+
+.statusHeader {
+  background: #FFFFFF;
+  padding: 24px 32px;
+  border-radius: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 10px 10px -10px rgba(72, 84, 159, 0.1);
+}
+
+.statusLeft {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  color: #858BB2;
+  font-size: 12px;
+}
+
+.statusRight { display: flex; gap: 8px; }
+
+/* Action Buttons */
+.editBtn, .deleteBtn, .paidBtn {
+  padding: 16px 24px;
+  border-radius: 24px;
+  font-weight: 700;
+  border: none;
+  cursor: pointer;
+}
+
+.editBtn { background: #F9FAFE; color: #7E88C3; }
+.deleteBtn { background: #EC5757; color: white; }
+.paidBtn { background: #7C5DFA; color: white; }
+
+/* Status Badges (Reusing Dashboard logic) */
+.statusBadge {
+  width: 104px;
+  height: 40px;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-weight: 700;
+}
+
+.pending { background: rgba(255, 143, 0, 0.06); color: #FF8F00; }
+.paid { background: rgba(51, 214, 159, 0.06); color: #33D69F; }
+.dot { width: 8px; height: 8px; border-radius: 50%; background: currentColor; }
+
+/* Main Card Content */
+.card {
+  background: #FFFFFF;
+  padding: 48px;
+  border-radius: 8px;
+  margin-top: 24px;
+  box-shadow: 0 10px 10px -10px rgba(72, 84, 159, 0.1);
+}
+
+.topInfo {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.id { font-size: 16px; color: #0C0E16; }
+.id span { color: #888EB0; }
+
+.senderAddress, .label {
+  color: #7E88C3;
+  font-size: 11px;
+  line-height: 18px;
+}
+
+.middleInfo {
+  display: grid;
+  grid-template-columns: 1fr 1.5fr 1.5fr;
+  gap: 40px;
+  margin-bottom: 45px;
+}
+
+.leftColumn {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.dateItem {
+  display: flex;
+  flex-direction: column;
+}
+
+.middleInfo h2 { font-size: 15px; margin: 12px 0; color: #0C0E16; }
+
+/* Items Table Styling */
+.itemsTable {
+  background: #F9FAFE;
+  padding: 32px;
+  border-radius: 8px 8px 0 0;
+  margin-top: 45px;
+}
+
+.tableHead {
+  display: grid;
+  grid-template-columns: 3fr 1fr 1fr 1fr;
+  color: #7E88C3;
+  font-size: 11px;
+  margin-bottom: 32px;
+}
+
+.tableRow {
+  display: grid;
+  grid-template-columns: 3fr 1fr 1fr 1fr;
+  margin-bottom: 32px;
+  align-items: center;
+}
+
+.itemName { font-weight: 700; color: #0C0E16; }
+.qty, .price { color: #7E88C3; font-weight: 700; }
+.rowTotal { color: #0C0E16; font-weight: 700; text-align: right; }
+
+.grandTotal {
+  background: #373B53;
+  padding: 32px;
+  border-radius: 0 0 8px 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: white;
+}
+
+.grandTotal h1 { font-size: 24px; margin: 0; }
